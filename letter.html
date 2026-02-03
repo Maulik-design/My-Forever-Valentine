@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Love 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="music_letter.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+  <h1>My Love 💕</h1>
+
+  <img src="letter.jpg" class="photo" alt="Us together">
+
+  <p> To my forever Valentine ❤️, I’ve been thinking about us and everything we’ve shared, and I can’t help but feel so lucky. You’ve been my rock, my safe place, and my biggest support, even through long distance. I don’t think I could’ve made it without you by my side.</p>
+
+  <p>I love everything about you, your intelligence, your drive, your care, and the way you love and support me through everything. You inspire me to be better, and you make me feel seen and understood in a way no one else ever has.</p>
+
+  <p>This is our first Valentine’s together, but I know it’s only the beginning. I want you to know, from the bottom of my heart, that you are my forever Valentine 💍. No matter the distance, no matter the challenges, you’re the one I want to share every moment with every laugh, every struggle, every victory. I love you completely and endlessly, and I promise to always be here for you, just like you’ve been for me.</p>
+
+  <h2>I love you to infinity and beyond 💘. Forever yours 💕</h2>
+</div>
+
+<script>
+  const music = document.getElementById("bgMusic");
+
+  // Start music on first interaction
+  function startMusic() {
+    music.play().catch(() => console.log("Autoplay blocked; tap to start music"));
+    document.removeEventListener("click", startMusic);
+    document.removeEventListener("touchstart", startMusic);
+  }
+  document.addEventListener("click", startMusic);
+  document.addEventListener("touchstart", startMusic);
+</script>
+
+</body>
+</html>
