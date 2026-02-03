@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Valentine 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Music -->
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Intro Screen -->
+<div id="introScreen" class="container">
+  <h1>💌 To Hayati, I made this just for you!</h1>
+  <p> I have something to ask you 💖</p>
+  <button id="continueBtn">Continue ✨</button>
+</div>
+
+<!-- Valentine Question -->
+<div id="valentineScreen" class="container hidden">
+  <h1>Hey beautiful 💕</h1>
+  <img src="us.jpg" alt="Us together" class="photo">
+  <p>I have something important to ask you…</p>
+  <h2>Will you be my Valentine? 💘</h2>
+
+  <div class="buttons">
+    <button id="yesBtn">YES 💖</button>
+    <button id="noBtn">NO 😢</button>
+  </div>
+
+  <div id="response" class="hidden">
+    <h2>You said YES 😍, you made the right decision 👀</h2>
+    <p>You just made me the happiest person alive ❤️</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
